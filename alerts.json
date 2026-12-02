@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-02",
+  "symbol": "AMD",
+  "time_et": "09:50",
+  "time_sofia": "16:50",
+  "entry": 465.11,
+  "stop": 457.2,
+  "target": 473.02,
+  "risk": 7.91,
+  "shares": 2,
+  "cost": 930.23,
+  "max_loss": 15.82,
+  "sized_by": "max loss",
+  "end_min": 590,
+  "range_high": 462.13,
+  "range_low": 452.27
+ },
+ {
   "date": "2026-11-20",
   "symbol": "PLTR",
   "time_et": "10:00",
