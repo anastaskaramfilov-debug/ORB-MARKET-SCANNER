@@ -1,14 +1,14 @@
 {
  "date": "2026-12-02",
- "checked_at_utc": "2026-12-02T15:20:40Z",
- "checked_et": "10:20",
+ "checked_at_utc": "2026-12-02T15:25:40Z",
+ "checked_et": "10:25",
  "early_close": false,
  "fetched": 8,
  "total": 8,
  "tickers": [
   {
    "symbol": "TSLA",
-   "last": 422.83,
+   "last": 422.9,
    "status": "breakout",
    "range_high": 422.0,
    "range_low": 415.48,
@@ -28,7 +28,7 @@
   },
   {
    "symbol": "NVDA",
-   "last": 150.23,
+   "last": 149.32,
    "status": "waiting",
    "range_high": 153.27,
    "range_low": 150.31,
@@ -36,7 +36,7 @@
   },
   {
    "symbol": "AMD",
-   "last": 458.79,
+   "last": 452.62,
    "status": "breakout",
    "range_high": 462.13,
    "range_low": 452.27,
@@ -56,7 +56,7 @@
   },
   {
    "symbol": "AAPL",
-   "last": 351.0,
+   "last": 351.55,
    "status": "waiting",
    "range_high": 352.3,
    "range_low": 349.46,
@@ -64,7 +64,7 @@
   },
   {
    "symbol": "META",
-   "last": 641.46,
+   "last": 639.68,
    "status": "waiting",
    "range_high": 655.75,
    "range_low": 645.69,
@@ -72,7 +72,7 @@
   },
   {
    "symbol": "AMZN",
-   "last": 263.82,
+   "last": 262.56,
    "status": "waiting",
    "range_high": 267.0,
    "range_low": 263.19,
@@ -80,7 +80,7 @@
   },
   {
    "symbol": "MSFT",
-   "last": 472.77,
+   "last": 471.66,
    "status": "waiting",
    "range_high": 476.18,
    "range_low": 468.07,
@@ -88,7 +88,7 @@
   },
   {
    "symbol": "PLTR",
-   "last": 182.75,
+   "last": 181.52,
    "status": "waiting",
    "range_high": 183.64,
    "range_low": 179.91,
