@@ -1,6 +1,23 @@
 [
  {
   "date": "2026-12-03",
+  "symbol": "AMD",
+  "time_et": "10:20",
+  "time_sofia": "17:20",
+  "entry": 478.16,
+  "stop": 471.51,
+  "target": 484.81,
+  "risk": 6.65,
+  "shares": 3,
+  "cost": 1434.48,
+  "max_loss": 19.95,
+  "sized_by": "max loss",
+  "end_min": 620,
+  "range_high": 477.99,
+  "range_low": 465.02
+ },
+ {
+  "date": "2026-12-03",
   "symbol": "TSLA",
   "time_et": "09:50",
   "time_sofia": "16:50",
