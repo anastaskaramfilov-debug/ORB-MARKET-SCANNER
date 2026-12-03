@@ -1,6 +1,23 @@
 [
  {
   "date": "2026-12-03",
+  "symbol": "AMZN",
+  "time_et": "11:10",
+  "time_sofia": "18:10",
+  "entry": 259.85,
+  "stop": 257.08,
+  "target": 262.62,
+  "risk": 2.77,
+  "shares": 5,
+  "cost": 1299.25,
+  "max_loss": 13.85,
+  "sized_by": "position cap",
+  "end_min": 670,
+  "range_high": 258.99,
+  "range_low": 255.18
+ },
+ {
+  "date": "2026-12-03",
   "symbol": "NVDA",
   "time_et": "10:55",
   "time_sofia": "17:55",
