@@ -1,6 +1,23 @@
 [
  {
   "date": "2026-12-03",
+  "symbol": "NVDA",
+  "time_et": "10:55",
+  "time_sofia": "17:55",
+  "entry": 150.05,
+  "stop": 147.79,
+  "target": 152.31,
+  "risk": 2.26,
+  "shares": 8,
+  "cost": 1200.4,
+  "max_loss": 18.08,
+  "sized_by": "max loss",
+  "end_min": 655,
+  "range_high": 149.47,
+  "range_low": 146.1
+ },
+ {
+  "date": "2026-12-03",
   "symbol": "AMD",
   "time_et": "10:20",
   "time_sofia": "17:20",
