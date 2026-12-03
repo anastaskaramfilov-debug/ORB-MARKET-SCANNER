@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-03",
+  "symbol": "TSLA",
+  "time_et": "09:50",
+  "time_sofia": "16:50",
+  "entry": 422.95,
+  "stop": 420.5,
+  "target": 425.4,
+  "risk": 2.45,
+  "shares": 3,
+  "cost": 1268.86,
+  "max_loss": 7.35,
+  "sized_by": "position cap",
+  "end_min": 590,
+  "range_high": 422.92,
+  "range_low": 418.08
+ },
+ {
   "date": "2026-12-02",
   "symbol": "TSLA",
   "time_et": "10:15",
