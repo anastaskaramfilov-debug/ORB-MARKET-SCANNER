@@ -1,6 +1,23 @@
 [
  {
   "date": "2026-12-03",
+  "symbol": "PLTR",
+  "time_et": "11:45",
+  "time_sofia": "18:45",
+  "entry": 184.42,
+  "stop": 182.41,
+  "target": 186.43,
+  "risk": 2.01,
+  "shares": 8,
+  "cost": 1475.36,
+  "max_loss": 16.08,
+  "sized_by": "position cap",
+  "end_min": 705,
+  "range_high": 183.86,
+  "range_low": 180.96
+ },
+ {
+  "date": "2026-12-03",
   "symbol": "AMZN",
   "time_et": "11:10",
   "time_sofia": "18:10",
