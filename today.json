@@ -1,134 +1,74 @@
 {
- "date": "2026-12-03",
- "checked_at_utc": "2026-12-03T20:35:40Z",
- "checked_et": "15:35",
+ "date": "2026-12-04",
+ "checked_at_utc": "2026-12-04T20:41:52Z",
+ "checked_et": "15:41",
  "early_close": false,
  "fetched": 8,
  "total": 8,
  "tickers": [
   {
    "symbol": "TSLA",
-   "last": 425.51,
-   "status": "breakout",
-   "range_high": 422.92,
-   "range_low": 418.08,
-   "breakout": {
-    "time_et": "09:50",
-    "time_sofia": "16:50",
-    "entry": 422.95,
-    "stop": 420.5,
-    "target": 425.4,
-    "risk": 2.45,
-    "shares": 3,
-    "cost": 1268.86,
-    "max_loss": 7.35,
-    "sized_by": "position cap",
-    "end_min": 590
-   }
+   "last": 409.21,
+   "status": "waiting",
+   "range_high": 424.57,
+   "range_low": 417.54,
+   "note": "no 5-minute close above 424.57 yet"
   },
   {
    "symbol": "NVDA",
-   "last": 149.85,
-   "status": "breakout",
-   "range_high": 149.47,
-   "range_low": 146.1,
-   "breakout": {
-    "time_et": "10:55",
-    "time_sofia": "17:55",
-    "entry": 150.05,
-    "stop": 147.79,
-    "target": 152.31,
-    "risk": 2.26,
-    "shares": 8,
-    "cost": 1200.4,
-    "max_loss": 18.08,
-    "sized_by": "max loss",
-    "end_min": 655
-   }
+   "last": 137.56,
+   "status": "waiting",
+   "range_high": 141.18,
+   "range_low": 138.63,
+   "note": "no 5-minute close above 141.18 yet"
   },
   {
    "symbol": "AMD",
-   "last": 490.76,
-   "status": "breakout",
-   "range_high": 477.99,
-   "range_low": 465.02,
-   "breakout": {
-    "time_et": "10:20",
-    "time_sofia": "17:20",
-    "entry": 478.16,
-    "stop": 471.51,
-    "target": 484.81,
-    "risk": 6.65,
-    "shares": 3,
-    "cost": 1434.48,
-    "max_loss": 19.95,
-    "sized_by": "max loss",
-    "end_min": 620
-   }
+   "last": 450.19,
+   "status": "waiting",
+   "range_high": 465.25,
+   "range_low": 448.17,
+   "note": "no 5-minute close above 465.25 yet"
   },
   {
    "symbol": "AAPL",
-   "last": 345.89,
+   "last": 344.86,
    "status": "waiting",
-   "range_high": 349.45,
-   "range_low": 345.62,
-   "note": "no 5-minute close above 349.45 yet"
+   "range_high": 350.92,
+   "range_low": 348.1,
+   "note": "no 5-minute close above 350.92 yet"
   },
   {
    "symbol": "META",
-   "last": 629.63,
+   "last": 624.31,
    "status": "waiting",
-   "range_high": 636.97,
-   "range_low": 630.02,
-   "note": "no 5-minute close above 636.97 yet"
+   "range_high": 651.28,
+   "range_low": 630.99,
+   "note": "no 5-minute close above 651.28 yet"
   },
   {
    "symbol": "AMZN",
-   "last": 258.86,
-   "status": "breakout",
-   "range_high": 258.99,
-   "range_low": 255.18,
-   "breakout": {
-    "time_et": "11:10",
-    "time_sofia": "18:10",
-    "entry": 259.85,
-    "stop": 257.08,
-    "target": 262.62,
-    "risk": 2.77,
-    "shares": 5,
-    "cost": 1299.25,
-    "max_loss": 13.85,
-    "sized_by": "position cap",
-    "end_min": 670
-   }
+   "last": 253.84,
+   "status": "waiting",
+   "range_high": 259.42,
+   "range_low": 255.11,
+   "note": "no 5-minute close above 259.42 yet"
   },
   {
    "symbol": "MSFT",
-   "last": 467.13,
+   "last": 447.87,
    "status": "waiting",
-   "range_high": 470.21,
-   "range_low": 465.51,
-   "note": "no 5-minute close above 470.21 yet"
+   "range_high": 459.16,
+   "range_low": 453.2,
+   "note": "no 5-minute close above 459.16 yet"
   },
   {
    "symbol": "PLTR",
-   "last": 182.76,
-   "status": "breakout",
-   "range_high": 183.86,
-   "range_low": 180.96,
-   "breakout": {
-    "time_et": "11:45",
-    "time_sofia": "18:45",
-    "entry": 184.42,
-    "stop": 182.41,
-    "target": 186.43,
-    "risk": 2.01,
-    "shares": 8,
-    "cost": 1475.36,
-    "max_loss": 16.08,
-    "sized_by": "position cap",
-    "end_min": 705
-   }
+   "last": 177.01,
+   "status": "waiting",
+   "range_high": 184.4,
+   "range_low": 179.17,
+   "note": "no 5-minute close above 184.40 yet"
   }
  ]
 }
