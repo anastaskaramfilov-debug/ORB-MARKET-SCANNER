@@ -1,74 +1,74 @@
 {
- "date": "2026-12-04",
- "checked_at_utc": "2026-12-04T21:05:40Z",
- "checked_et": "16:05",
+ "date": "2026-12-15",
+ "checked_at_utc": "2026-12-15T14:50:40Z",
+ "checked_et": "09:50",
  "early_close": false,
  "fetched": 8,
  "total": 8,
  "tickers": [
   {
    "symbol": "TSLA",
-   "last": 410.65,
+   "last": 376.15,
    "status": "waiting",
-   "range_high": 424.57,
-   "range_low": 417.54,
-   "note": "no 5-minute close above 424.57 yet"
+   "range_high": 379.02,
+   "range_low": 369.6,
+   "note": "no 5-minute close above 379.02 yet"
   },
   {
    "symbol": "NVDA",
-   "last": 138.81,
+   "last": 122.6,
    "status": "waiting",
-   "range_high": 141.18,
-   "range_low": 138.63,
-   "note": "no 5-minute close above 141.18 yet"
+   "range_high": 123.57,
+   "range_low": 122.02,
+   "note": "no 5-minute close above 123.57 yet"
   },
   {
    "symbol": "AMD",
-   "last": 451.14,
+   "last": 410.44,
    "status": "waiting",
-   "range_high": 465.25,
-   "range_low": 448.17,
-   "note": "no 5-minute close above 465.25 yet"
+   "range_high": 420.47,
+   "range_low": 409.22,
+   "note": "no 5-minute close above 420.47 yet"
   },
   {
    "symbol": "AAPL",
-   "last": 345.87,
+   "last": 331.73,
    "status": "waiting",
-   "range_high": 350.92,
-   "range_low": 348.1,
-   "note": "no 5-minute close above 350.92 yet"
+   "range_high": 333.37,
+   "range_low": 330.38,
+   "note": "no 5-minute close above 333.37 yet"
   },
   {
    "symbol": "META",
-   "last": 625.7,
+   "last": 670.94,
    "status": "waiting",
-   "range_high": 651.28,
-   "range_low": 630.99,
-   "note": "no 5-minute close above 651.28 yet"
+   "range_high": 678.41,
+   "range_low": 666.51,
+   "note": "no 5-minute close above 678.41 yet"
   },
   {
    "symbol": "AMZN",
-   "last": 254.52,
+   "last": 256.36,
    "status": "waiting",
-   "range_high": 259.42,
-   "range_low": 255.11,
-   "note": "no 5-minute close above 259.42 yet"
+   "range_high": 259.52,
+   "range_low": 255.66,
+   "note": "no 5-minute close above 259.52 yet"
   },
   {
    "symbol": "MSFT",
-   "last": 450.0,
+   "last": 432.8,
    "status": "waiting",
-   "range_high": 459.16,
-   "range_low": 453.2,
-   "note": "no 5-minute close above 459.16 yet"
+   "range_high": 436.3,
+   "range_low": 431.84,
+   "note": "no 5-minute close above 436.30 yet"
   },
   {
    "symbol": "PLTR",
-   "last": 177.92,
+   "last": 178.63,
    "status": "waiting",
-   "range_high": 184.4,
-   "range_low": 179.17,
-   "note": "no 5-minute close above 184.40 yet"
+   "range_high": 180.39,
+   "range_low": 175.5,
+   "note": "no 5-minute close above 180.39 yet"
   }
  ]
 }
