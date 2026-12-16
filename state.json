@@ -1,5 +1,12 @@
 {
- "date": "2026-12-15",
- "alerted": [],
- "flat_sent": false
+ "date": "2026-12-16",
+ "alerted": [
+  "AMD",
+  "AAPL",
+  "META",
+  "AMZN",
+  "MSFT",
+  "PLTR"
+ ],
+ "flat_sent": true
 }
