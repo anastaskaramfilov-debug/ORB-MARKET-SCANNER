@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "checked_at_utc": "2026-12-16T21:00:40Z",
- "checked_et": "16:00",
+ "checked_at_utc": "2026-12-16T21:05:40Z",
+ "checked_et": "16:05",
  "early_close": false,
  "fetched": 8,
  "total": 8,
@@ -44,7 +44,7 @@
   },
   {
    "symbol": "AAPL",
-   "last": 326.4,
+   "last": 326.57,
    "status": "breakout",
    "range_high": 326.65,
    "range_low": 323.2,
@@ -64,7 +64,7 @@
   },
   {
    "symbol": "META",
-   "last": 678.3,
+   "last": 677.91,
    "status": "breakout",
    "range_high": 676.5,
    "range_low": 661.55,
@@ -84,7 +84,7 @@
   },
   {
    "symbol": "AMZN",
-   "last": 250.09,
+   "last": 250.29,
    "status": "breakout",
    "range_high": 249.71,
    "range_low": 246.88,
