@@ -1,14 +1,14 @@
 {
  "date": "2026-12-17",
- "checked_at_utc": "2026-12-17T21:00:40Z",
- "checked_et": "16:00",
+ "checked_at_utc": "2026-12-17T21:05:40Z",
+ "checked_et": "16:05",
  "early_close": false,
  "fetched": 8,
  "total": 8,
  "tickers": [
   {
    "symbol": "TSLA",
-   "last": 376.1,
+   "last": 376.03,
    "status": "breakout",
    "range_high": 376.08,
    "range_low": 371.08,
