@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "alerted": [
   "TSLA",
   "NVDA",
@@ -10,5 +10,5 @@
   "MSFT",
   "PLTR"
  ],
- "flat_sent": true
+ "flat_sent": false
 }
