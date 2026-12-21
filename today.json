@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "checked_at_utc": "2026-12-21T21:00:40Z",
- "checked_et": "16:00",
+ "checked_at_utc": "2026-12-21T21:05:40Z",
+ "checked_et": "16:05",
  "early_close": false,
  "fetched": 8,
  "total": 8,
@@ -100,7 +100,7 @@
   },
   {
    "symbol": "PLTR",
-   "last": 207.01,
+   "last": 207.04,
    "status": "waiting",
    "range_high": 210.97,
    "range_low": 205.55,
