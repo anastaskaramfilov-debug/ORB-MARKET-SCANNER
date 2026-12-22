@@ -1,110 +1,134 @@
 {
- "date": "2026-12-21",
- "checked_at_utc": "2026-12-21T21:05:40Z",
- "checked_et": "16:05",
+ "date": "2026-12-22",
+ "checked_at_utc": "2026-12-22T19:10:49Z",
+ "checked_et": "14:10",
  "early_close": false,
  "fetched": 8,
  "total": 8,
  "tickers": [
   {
    "symbol": "TSLA",
-   "last": 391.54,
-   "status": "waiting",
-   "range_high": 406.2,
-   "range_low": 398.6,
-   "note": "no 5-minute close above 406.20 yet"
-  },
-  {
-   "symbol": "NVDA",
-   "last": 141.44,
-   "status": "waiting",
-   "range_high": 145.93,
-   "range_low": 141.14,
-   "note": "no 5-minute close above 145.93 yet"
-  },
-  {
-   "symbol": "AMD",
-   "last": 504.94,
-   "status": "waiting",
-   "range_high": 514.3,
-   "range_low": 502.0,
-   "note": "no 5-minute close above 514.30 yet"
-  },
-  {
-   "symbol": "AAPL",
-   "last": 342.01,
+   "last": 392.63,
    "status": "breakout",
-   "range_high": 341.44,
-   "range_low": 336.11,
-   "breakout": {
-    "time_et": "11:00",
-    "time_sofia": "18:00",
-    "entry": 341.49,
-    "stop": 338.77,
-    "target": 344.21,
-    "risk": 2.72,
-    "shares": 4,
-    "cost": 1365.96,
-    "max_loss": 10.88,
-    "sized_by": "position cap",
-    "end_min": 660
-   }
-  },
-  {
-   "symbol": "META",
-   "last": 722.49,
-   "status": "breakout",
-   "range_high": 733.57,
-   "range_low": 722.67,
+   "range_high": 389.51,
+   "range_low": 382.68,
    "breakout": {
     "time_et": "10:20",
     "time_sofia": "17:20",
-    "entry": 733.59,
-    "stop": 728.12,
-    "target": 739.06,
-    "risk": 5.47,
-    "shares": 2,
-    "cost": 1467.18,
-    "max_loss": 10.94,
+    "entry": 390.99,
+    "stop": 386.1,
+    "target": 395.88,
+    "risk": 4.89,
+    "shares": 3,
+    "cost": 1172.98,
+    "max_loss": 14.67,
     "sized_by": "position cap",
     "end_min": 620
+   }
+  },
+  {
+   "symbol": "NVDA",
+   "last": 135.49,
+   "status": "breakout",
+   "range_high": 136.22,
+   "range_low": 133.89,
+   "breakout": {
+    "time_et": "10:00",
+    "time_sofia": "17:00",
+    "entry": 136.35,
+    "stop": 135.06,
+    "target": 137.64,
+    "risk": 1.29,
+    "shares": 11,
+    "cost": 1499.9,
+    "max_loss": 14.19,
+    "sized_by": "position cap",
+    "end_min": 600
+   }
+  },
+  {
+   "symbol": "AMD",
+   "last": 473.4,
+   "status": "waiting",
+   "range_high": 479.75,
+   "range_low": 467.24,
+   "note": "no 5-minute close above 479.75 yet"
+  },
+  {
+   "symbol": "AAPL",
+   "last": 341.73,
+   "status": "waiting",
+   "range_high": 345.6,
+   "range_low": 342.58,
+   "note": "no 5-minute close above 345.60 yet"
+  },
+  {
+   "symbol": "META",
+   "last": 733.38,
+   "status": "breakout",
+   "range_high": 730.69,
+   "range_low": 725.08,
+   "breakout": {
+    "time_et": "10:30",
+    "time_sofia": "17:30",
+    "entry": 731.88,
+    "stop": 727.89,
+    "target": 735.87,
+    "risk": 3.99,
+    "shares": 2,
+    "cost": 1463.75,
+    "max_loss": 7.98,
+    "sized_by": "position cap",
+    "end_min": 630
    }
   },
   {
    "symbol": "AMZN",
-   "last": 269.62,
-   "status": "waiting",
-   "range_high": 269.54,
-   "range_low": 267.54,
-   "note": "no 5-minute close above 269.54 yet"
-  },
-  {
-   "symbol": "MSFT",
-   "last": 458.76,
+   "last": 271.89,
    "status": "breakout",
-   "range_high": 464.66,
-   "range_low": 460.0,
+   "range_high": 271.65,
+   "range_low": 269.88,
    "breakout": {
     "time_et": "10:20",
     "time_sofia": "17:20",
-    "entry": 465.15,
-    "stop": 462.33,
-    "target": 467.97,
-    "risk": 2.82,
-    "shares": 3,
-    "cost": 1395.45,
-    "max_loss": 8.46,
+    "entry": 271.68,
+    "stop": 270.76,
+    "target": 272.6,
+    "risk": 0.92,
+    "shares": 5,
+    "cost": 1358.38,
+    "max_loss": 4.6,
     "sized_by": "position cap",
     "end_min": 620
    }
   },
   {
+   "symbol": "MSFT",
+   "last": 457.76,
+   "status": "breakout",
+   "range_high": 460.68,
+   "range_low": 456.83,
+   "breakout": {
+    "time_et": "10:15",
+    "time_sofia": "17:15",
+    "entry": 460.97,
+    "stop": 458.75,
+    "target": 463.19,
+    "risk": 2.22,
+    "shares": 3,
+    "cost": 1382.91,
+    "max_loss": 6.66,
+    "sized_by": "position cap",
+    "end_min": 615
+   }
+  },
+  {
    "symbol": "PLTR",
-   "last": 207.04,
+   "last": 205.28,
    "status": "waiting",
-   "range_high": 210.97,
-   "range_low": 205.55,
-   "note": "no 5-minute close above 210.97 yet"
+   "range_high": 206.22,
+   "range_low": 202.0,
+   "note": "no 5-minute close above 206.22 yet"
   }
  ]
 }
