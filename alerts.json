@@ -1,6 +1,23 @@
 [
  {
   "date": "2026-12-23",
+  "symbol": "AAPL",
+  "time_et": "14:35",
+  "time_sofia": "21:35",
+  "entry": 343.02,
+  "stop": 341.67,
+  "target": 344.37,
+  "risk": 1.35,
+  "shares": 4,
+  "cost": 1372.1,
+  "max_loss": 5.4,
+  "sized_by": "position cap",
+  "end_min": 875,
+  "range_high": 342.96,
+  "range_low": 340.38
+ },
+ {
+  "date": "2026-12-23",
   "symbol": "PLTR",
   "time_et": "10:00",
   "time_sofia": "17:00",
