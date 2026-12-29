@@ -1,11 +1,8 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-29",
  "alerted": [
-  "TSLA",
-  "NVDA",
-  "AMD",
-  "PLTR",
-  "AAPL"
+  "META",
+  "PLTR"
  ],
- "flat_sent": true
+ "flat_sent": false
 }
